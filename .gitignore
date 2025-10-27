@@ -1,0 +1,8 @@
+road/
+predictions/
+predictions_aug/
+images/
+masks/
+runs/
+runs_*/
+__pycache__/
